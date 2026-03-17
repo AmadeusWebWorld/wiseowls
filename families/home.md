@@ -1,1 +1,0 @@
-## Welcome to %section_r% @ %siteName%
