@@ -1,4 +1,4 @@
 <?php
-setup_cdn('work/ganymede/');
-if (getPageParameterAt(3))
+setup_cdn();
+if (getPageParameterAt())
 	variable('skip-container-for-this-page', true);
