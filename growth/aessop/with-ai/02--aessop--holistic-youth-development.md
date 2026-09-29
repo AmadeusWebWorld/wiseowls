@@ -17,6 +17,8 @@ All Emotional, Social and Spiritual Orchestrating Programs, which runs strongly 
 
 Lets begin by discussing it's acute need if we are to make the world work. I will list its 7 themes soon
 
+<!--more-->
+
 ## Response:
 That's an insightful introduction to **WiseOwls.life** and its mission to foster responsible, proactive youth. The concept of the **Aessop** program (All Emotional, Social and Spiritual Orchestrating Programs) is particularly compelling, especially as a counterpoint to traditional, skills-only education.
 

@@ -4,5 +4,9 @@ variables([
 ]);
 
 function site_before_render() {
-	autosetPageMenu();
+	if (!sectionIs('do'))
+		autosetPageMenu([VARDontOverwriteLogo => true]);
 }
+
+if (nodeIs(SITEHOME))
+	setHtmlVariable(VARWelcomeMessage, getSnippet('welcome'));

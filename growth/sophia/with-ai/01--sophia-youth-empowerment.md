@@ -8,7 +8,7 @@
 <!--start-excerpt-->
 
 ## Prompt:
-Https://docs.google.com/document/d/1FdCB29Wgom-z5EXjTQ5kCnykkv5Ig9zMCMJHi6Dp814/edit?usp=drivesdk
+[Sophia Brochure - Dec 2024](https://docs.google.com/document/d/1FdCB29Wgom-z5EXjTQ5kCnykkv5Ig9zMCMJHi6Dp814/edit?usp=drivesdk)
 
 ## Response:
 I've retrieved the document, **"Sophia 1. Youth Empowerment Brochure - Dec 2024,"** which appears to be an overview of a youth empowerment course.

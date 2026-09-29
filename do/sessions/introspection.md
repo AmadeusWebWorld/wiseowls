@@ -1,23 +1,3 @@
-## Welcome to Ganymede.
-
-This section is being developed but here are a few important links.
-
-1. [Why Imran Does This](%url%%nodeSlug%/people/friends/imran/)?
-
-2. What are the [12 Dimensions of Advanced Integral Living](%url%%nodeSlug%/foundation/learning/)?
-
-3. What is [ATT / WiseOwls Conscious Blogging](%url%%nodeSlug%/growth/aspire-to-thrive/with-ai/01--using-wiseowls--and-aspiring-to-thrive/) for Children and Families?
-
-4. How Imran [guided an AI Persona](%url%%nodeSlug%/people/takers/alla/) to start the Aspire to Thrive Springboard Program?
-
-5. What [Goodness can mean in the 21st century](growth/goodness/with-ai/01--the-goodness-project--learning-and-hope/) when weve left off our pettinesses and callousness?
-
-6. [3 articles on AESSOP for Emotional Social and Spiritual Development](%url%%nodeSlug%/growth/aessop/with-ai/) as conducted in 2021/22 and expanded on later.
-
-<small>At each link, follow the blue bar / menu for related pages. Dont mind if some are still being developed.</small>
-
----
-
 ## Enrollment / Feedback Form
 
 <!--start-engage-->
@@ -37,6 +17,8 @@ This section is being developed but here are a few important links.
 3. We are here to build Web Ecosystems that can function without any social media, falling back to email and messengers like whatsapp.
 4. Without databases, there is no user data / personalization for the "Algorithms" to crunch and control.
 5. Ads are conscious ads from like minded sovreign builders whose motives are out in the open thanks to "whois" sections.
+
+<!--more-->
 
 ### Why Join Now
 

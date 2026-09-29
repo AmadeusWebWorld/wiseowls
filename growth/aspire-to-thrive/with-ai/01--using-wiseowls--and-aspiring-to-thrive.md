@@ -10,13 +10,15 @@
 ## Prompt:
 WiseOwls.life is a new kind of blogging platform, for the spiritual aspirants (Sadhakas), the socially minded (Karmayogins), the conscious parents trying to raise emotionally grounded youth, the changemakers, and the families who like sharing their ebullience online that their wider family can stay in touch / be inspired by.
 
-Today, Oct 10th, I Imran am launching it as a series of ai conversations, asking my own mother to find her voice on it, and demoing my own ideas for programs at growth.wiseowls.life.
+Today, Oct 10th 2025, I Imran am launching it as a series of ai conversations, asking my own mother to find her voice on it, and demoing my own ideas for programs at growth.wiseowls.life.
 
 I invite all my friends and elder friends to check it out and share or comment on it. It requires an alignmrnt of a new kind of DNA, that of the "forerunner," embodying strength and goodness.
 
 We borrow this Earth from our children, so its bad enough the mess we are leaving them, but not giving at least a few the communication skills amd tools to face the mess headlong with us is true negligence.
 
 Some sobering thoughts. Time to show true grit,
+
+<!--more-->
 
 ## Response:
 That's an inspiring vision, Imran!
